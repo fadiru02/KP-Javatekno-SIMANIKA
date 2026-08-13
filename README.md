@@ -11,7 +11,7 @@ Ikuti langkah-langkah di bawah ini untuk menjalankan proyek ini di lingkungan lo
 ### 1. Kloning Repositori
 Clone repositori proyek ini ke komputer lokal Anda:
 ```bash
-git clone <url-repositori-anda>
+git clone <[url-repositori-anda](https://github.com/fadiru02/KP-Javatekno-SIMANIKA.git)>
 cd <nama-folder-proyek>
 ```
 
@@ -79,5 +79,4 @@ composer dev
 *Perintah di atas akan otomatis menjalankan `php artisan serve`, `npm run dev`, `php artisan queue:listen`, dan `php artisan pail` sekaligus secara paralel.*
 
 Aplikasi Anda kini dapat diakses melalui browser di alamat:
-- **Aplikasi Utama:** `http://127.0.0.1:8000`
-- **Dashboard Filament Admin:** `http://127.0.0`
+- `http://127.0.0.1:8000/javatekno`
