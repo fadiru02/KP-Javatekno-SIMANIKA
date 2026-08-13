@@ -1,0 +1,25 @@
+{
+    "files": {
+        "resources/js/utils.js": [
+            "dark-theme"
+        ]
+    },
+    "helpers": [],
+    "internalDependencies": {
+        "icon": [
+            "button",
+            "input",
+            "radio",
+            "dropdown",
+            "navbar",
+            "badge"
+        ],
+        "badge": [
+            "navbar"
+        ],
+        "button": [
+            "navbar",
+            "badge"
+        ]
+    }
+}

@@ -1,0 +1,7 @@
+/* Mengimpor basis utama Tailwind v4 */
+@import "tailwindcss";
+
+@import "../../vendor/filament/filament/resources/css/index.css";
+
+@source "../../resources/views/components/ui/**/*.blade.php";
+@source "../../vendor/filament/**/*.blade.php";

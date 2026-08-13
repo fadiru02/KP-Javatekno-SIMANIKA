@@ -1,0 +1,41 @@
+{
+    "project_hash": "7d7c0b81-8164-4970-a317-e68ae3a2899d",
+    "components": {
+        "button": {
+            "installationTime": 1782390118
+        },
+        "icon": {
+            "installationTime": 1782390147
+        },
+        "card": {
+            "installationTime": 1782404034
+        },
+        "separator": {
+            "installationTime": 1782390150
+        },
+        "input": {
+            "installationTime": 1782404134
+        },
+        "textarea": {
+            "installationTime": 1782404157
+        },
+        "radio": {
+            "installationTime": 1782404181
+        },
+        "heading": {
+            "installationTime": 1782404210
+        },
+        "text": {
+            "installationTime": 1782404224
+        },
+        "dropdown": {
+            "installationTime": 1782406866
+        },
+        "navbar": {
+            "installationTime": 1782407667
+        },
+        "badge": {
+            "installationTime": 1782408203
+        }
+    }
+}
